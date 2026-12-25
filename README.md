@@ -27,7 +27,7 @@ The form at https://buildbreak.sh/submit is behind a login, so this list comes f
 
 - [x] Live app URL: https://pass-the-thought.vercel.app
 - [x] Public GitHub repo URL: https://github.com/raj921/pass-the-thought
-- [ ] Partners used (Convex plus at least one)
+- [x] Partners used: Convex, and Sentry for error reports from the live app (`src/instrumentation-client.ts`)
 - [ ] App name and short description (inferred from the public gallery)
 - [ ] `hackathon.md` build log in the repo (recommended, not required)
 
