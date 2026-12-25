@@ -29,7 +29,7 @@ The form at https://buildbreak.sh/submit is behind a login, so this list comes f
 - [x] Public GitHub repo URL: https://github.com/raj921/pass-the-thought
 - [x] Partners used: Convex, and Sentry for error reports from the live app (`src/instrumentation-client.ts`)
 - [ ] App name and short description (inferred from the public gallery)
-- [ ] `hackathon.md` build log in the repo (recommended, not required)
+- [x] `hackathon.md` build log in the repo (the form asks for it)
 
 ## Rules that affect the build
 
