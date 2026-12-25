@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --paper: #f1f5f0;
+  --ink: #10261f;
+  --quiet: #47604f;
+  --line: #6d8577;
+  --wash: #dfe9e0;
+  --action: #b83510;
+  --on-action: #ffffff;
+  /* The board stays dark in both themes so the chalk always reads. */
+  --board: #143229;
+  --chalk: #eef5ee;
+  --chalk-quiet: #a5c0b2;
+  --thought: #ffd23f;
+  --on-thought: #10261f;
+  --page: #fffdf5;
+}
+
+.dark {
+  --paper: #0a1712;
+  --ink: #e8f1ea;
+  --quiet: #a3bbae;
+  --line: #64806f;
+  --wash: #1a3228;
+  --action: #ff8f66;
+  --on-action: #240c02;
+  --board: #11291f;
+  --page: #16281f;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-quiet: var(--quiet);
+  --color-line: var(--line);
+  --color-wash: var(--wash);
+  --color-action: var(--action);
+  --color-on-action: var(--on-action);
+  --color-board: var(--board);
+  --color-chalk: var(--chalk);
+  --color-chalk-quiet: var(--chalk-quiet);
+  --color-thought: var(--thought);
+  --color-on-thought: var(--on-thought);
+  --color-page: var(--page);
+  --color-white: #ffffff;
+  --color-black: #000000;
+
+  --font-sans: var(--font-atkinson);
+  --font-display: var(--font-bricolage);
+
+  /* Five sizes, each 1.25 times the last (the largest skips a step). */
+  --text-*: initial;
+  --text-base: 1rem;
+  --text-base--line-height: 1.5;
+  --text-lg: 1.25rem;
+  --text-lg--line-height: 1.4;
+  --text-xl: 1.5625rem;
+  --text-xl--line-height: 1.5;
+  --text-2xl: 1.953rem;
+  --text-2xl--line-height: 1.2;
+  --text-3xl: 3.052rem;
+  --text-3xl--line-height: 1.05;
+
+  /* Everything sits on an 8 px grid; halves are allowed inside controls. */
+  --spacing: 0.5rem;
+  --radius-*: initial;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --default-transition-duration: 150ms;
+  --default-transition-timing-function: ease-out;
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+  }
+  h1, h2, h3 {
+    font-family: var(--font-display);
+    font-weight: 700;
+    text-wrap: balance;
+  }
+  button:not(:disabled), summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--ink);
+    outline-offset: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
