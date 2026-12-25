@@ -1,5 +1,7 @@
 # Pass the Thought
 
+Live: https://pass-the-thought.vercel.app
+
 Your class is the AI. Each phone in the room holds a piece of a real language model, and together they tell a story.
 
 The model is stories15M from [karpathy/tinyllamas](https://huggingface.co/karpathy/tinyllamas) (MIT), quantized by `scripts/slice-model.ts`.
@@ -23,8 +25,8 @@ Winners are announced Fri Jan 22, 2027.
 
 The form at https://buildbreak.sh/submit is behind a login, so this list comes from the public rules and is not confirmed against the form.
 
-- [ ] Live app URL
-- [ ] Public GitHub repo URL
+- [x] Live app URL: https://pass-the-thought.vercel.app
+- [x] Public GitHub repo URL: https://github.com/raj921/pass-the-thought
 - [ ] Partners used (Convex plus at least one)
 - [ ] App name and short description (inferred from the public gallery)
 - [ ] `hackathon.md` build log in the repo (recommended, not required)
